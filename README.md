@@ -1,1 +1,16 @@
 A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Hash Table
+|  |
+| ------- |
+| [2405-optimal-partition-of-string](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/2405-optimal-partition-of-string) |
+## String
+|  |
+| ------- |
+| [2405-optimal-partition-of-string](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/2405-optimal-partition-of-string) |
+## Greedy
+|  |
+| ------- |
+| [2405-optimal-partition-of-string](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/2405-optimal-partition-of-string) |
+<!---LeetCode Topics End-->
