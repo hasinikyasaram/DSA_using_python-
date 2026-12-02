@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0258-add-digits) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Simulation
 |  |
 | ------- |
@@ -30,4 +31,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0258-add-digits) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Array
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
