@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0258-add-digits) |
+| [1952-three-divisors](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Simulation
 |  |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0258-add-digits) |
+| [1952-three-divisors](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Array
 |  |
@@ -44,4 +46,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Enumeration
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1952-three-divisors) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
