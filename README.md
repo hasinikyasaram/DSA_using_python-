@@ -18,4 +18,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1768-merge-strings-alternately](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1768-merge-strings-alternately) |
+## Math
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0258-add-digits) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
