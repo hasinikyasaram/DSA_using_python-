@@ -8,9 +8,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1768-merge-strings-alternately](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1768-merge-strings-alternately) |
 | [2405-optimal-partition-of-string](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/2405-optimal-partition-of-string) |
 ## Greedy
 |  |
 | ------- |
 | [2405-optimal-partition-of-string](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/2405-optimal-partition-of-string) |
+## Two Pointers
+|  |
+| ------- |
+| [1768-merge-strings-alternately](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1768-merge-strings-alternately) |
 <!---LeetCode Topics End-->
