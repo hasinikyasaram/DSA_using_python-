@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0412-fizz-buzz) |
 | [1518-water-bottles](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1518-water-bottles) |
@@ -74,4 +75,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1672-richest-customer-wealth) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0231-power-of-two) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
