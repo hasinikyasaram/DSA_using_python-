@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0268-missing-number) |
 | [2405-optimal-partition-of-string](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/2405-optimal-partition-of-string) |
 ## String
 |  |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0412-fizz-buzz) |
 | [1518-water-bottles](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1518-water-bottles) |
 | [1952-three-divisors](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1952-three-divisors) |
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0268-missing-number) |
 | [1480-running-sum-of-1d-array](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1672-richest-customer-wealth) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -79,8 +82,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0268-missing-number) |
 ## Recursion
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0231-power-of-two) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/hasinikyasaram/DSA_using_python-/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
